@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import { Navbar } from './Navbar'
 import { Footer } from './Footer'
 import { ScrollToTop } from './ScrollToTop'
+import { FloatingContactButtons } from './FloatingContactButtons'
 
 export function Layout() {
   const { pathname } = useLocation()
@@ -30,6 +31,7 @@ export function Layout() {
         </AnimatePresence>
       </main>
       <Footer />
+      <FloatingContactButtons />
     </div>
   )
 }

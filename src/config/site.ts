@@ -4,6 +4,16 @@
  * VITE_WEB3FORMS_ACCESS_KEY (Contact + Admissions; see formsAdapter),
  * VITE_FORM_API_URL (custom JSON endpoint if Web3Forms unset).
  */
+function envStr(val: unknown): string {
+  return typeof val === 'string' ? val.trim() : ''
+}
+
+const phone1 = envStr(import.meta.env.VITE_SCHOOL_PHONE_1)
+const phone2 = envStr(import.meta.env.VITE_SCHOOL_PHONE_2)
+const schoolEmail = envStr(import.meta.env.VITE_SCHOOL_EMAIL)
+const admissionsEmail = envStr(import.meta.env.VITE_SCHOOL_ADMISSIONS_EMAIL) || schoolEmail
+const whatsappUrl = envStr(import.meta.env.VITE_SCHOOL_WHATSAPP_URL)
+
 export const site = {
   schoolName: 'Rishi Raj Public School',
   /** Shown in navbar / hero pill (Emergent-style) */
@@ -20,10 +30,11 @@ export const site = {
     'Rajasthan',
   ] as const,
   pinCode: '341520',
-  phones: ['+91 9783653030', '+91 9783934195'],
-  emails: ['rpsmokheri@gmail.com'],
-  /** WhatsApp deep link; replace number when confirmed */
-  whatsappUrl: 'https://wa.me/919783653030',
+  phones: [phone1, phone2].filter(Boolean),
+  emails: [schoolEmail].filter(Boolean),
+  admissionsEmail,
+  /** WhatsApp deep link; configured via VITE_SCHOOL_WHATSAPP_URL */
+  whatsappUrl,
   principalName: 'Mr.Om Prakash Paliwal',
   foundedYear: 2020,
   logoSrc: '/images/logo.svg',
@@ -39,10 +50,15 @@ export const site = {
       ? import.meta.env.VITE_MAP_EMBED_URL
       : 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d628.0670122286717!2d72.31907249354518!3d27.065423547527338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3940c3c8d52959a7%3A0x19079b28bf934807!2sRISHIRAJ%20SCHOOL%20MOKHERI!5e0!3m2!1sen!2sin!4v1795861027713!5m2!1sen!2sin'),
   socialUrls: {
-    facebook: 'https://www.facebook.com/rishirajschool',
-    youtube: 'https://www.youtube.com/@RishirajPublicSchoolMokheri',
-    whatsapp: 'https://wa.me/919783653030',
-    instagram: 'https://www.instagram.com/rishirajschool/',
+    facebook: envStr(import.meta.env.VITE_SOCIAL_FACEBOOK_URL),
+    youtube: envStr(import.meta.env.VITE_SOCIAL_YOUTUBE_URL),
+    whatsapp: whatsappUrl,
+    instagram: envStr(import.meta.env.VITE_SOCIAL_INSTAGRAM_URL),
+  },
+  devContact: {
+    phone: envStr(import.meta.env.VITE_DEV_PHONE),
+    email: envStr(import.meta.env.VITE_DEV_EMAIL),
+    whatsappUrl: envStr(import.meta.env.VITE_DEV_WHATSAPP_URL),
   },
 } as const;
 

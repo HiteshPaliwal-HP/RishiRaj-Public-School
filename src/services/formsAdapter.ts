@@ -7,6 +7,8 @@
  * 3. mailto: fallback (opens mail client)
  */
 
+import { site } from '../config/site'
+
 const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit'
 
 /** Returned by all submit* functions — check usedMailtoFallback when debugging Network tab. */
@@ -86,13 +88,13 @@ function buildMailtoContact(p: ContactFormPayload): string {
   const body = encodeURIComponent(
     `Name: ${p.fullName}\nPhone: ${p.phone}\nEmail: ${p.email}\nChild: ${p.childName}\nClass: ${p.classApplying}\n\n${p.message}`,
   )
-  return `mailto:info@rishirajschool.in?subject=${subject}&body=${body}`
+  return `mailto:${site.emails[0] ?? ''}?subject=${subject}&body=${body}`
 }
 
 function buildMailtoSimpleContact(p: SimpleContactPayload): string {
   const subject = encodeURIComponent(p.subject.trim() || 'Website contact')
   const body = encodeURIComponent(`From: ${p.name}\nEmail: ${p.email}\n\n${p.message}`)
-  return `mailto:info@rishirajschool.in?subject=${subject}&body=${body}`
+  return `mailto:${site.emails[0] ?? ''}?subject=${subject}&body=${body}`
 }
 
 function buildMailtoAdmission(p: AdmissionFormPayload): string {
@@ -100,7 +102,7 @@ function buildMailtoAdmission(p: AdmissionFormPayload): string {
   const body = encodeURIComponent(
     `Parent: ${p.parentName}\nPhone: ${p.phone}\nEmail: ${p.email}\nChild: ${p.childName}\nClass: ${p.classApplying}\n\n${p.message}`,
   )
-  return `mailto:admissions@rishirajschool.in?subject=${subject}&body=${body}`
+  return `mailto:${site.admissionsEmail}?subject=${subject}&body=${body}`
 }
 
 async function postCustomJson(path: string, body: unknown): Promise<FormSubmitResult> {

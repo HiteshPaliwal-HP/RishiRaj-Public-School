@@ -8,16 +8,16 @@ export function StatsSection() {
     <section id="stats" className="stats stats--emergent">
       <div className="rr-container stats__bar">
         <div className="stats__cell">
-          <AnimatedCounter end={19} suffix="+" label={t('home.statsBar.years')} />
+          <AnimatedCounter end={6} suffix="+" label={t('home.statsBar.years')} />
         </div>
         <div className="stats__cell">
-          <AnimatedCounter end={2400} label={t('home.statsBar.students')} />
+          <AnimatedCounter end={1200} label={t('home.statsBar.students')} />
         </div>
         <div className="stats__cell">
-          <AnimatedCounter end={180} suffix="+" label={t('home.statsBar.educators')} />
+          <AnimatedCounter end={65} suffix="+" label={t('home.statsBar.educators')} />
         </div>
         <div className="stats__cell">
-          <AnimatedCounter end={42} label={t('home.statsBar.clubs')} />
+          <AnimatedCounter end={30} label={t('home.statsBar.clubs')} />
         </div>
       </div>
     </section>

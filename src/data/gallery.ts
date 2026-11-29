@@ -58,24 +58,27 @@ function itemsFromGlob(
     })
 }
 
-/* Vite must see literal strings here (no `${}`) so every photo is bundled. */
+/* Vite must see literal strings here (no `${}`) so every photo is bundled.
+   We only glob .webp — the compressed versions produced by scripts/compress-gallery.mjs.
+   Original JPEGs remain in the folders but are intentionally excluded to keep
+   the build fast and the bundle small. */
 const globEvents = import.meta.glob(
-  '../../Images/Events/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp,WEBP}',
+  '../../Images/Events/*.webp',
   { eager: true, query: '?url', import: 'default' },
 ) as Record<string, string>
 
 const globClassrooms = import.meta.glob(
-  '../../Images/Classrooms/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp,WEBP}',
+  '../../Images/Classrooms/*.webp',
   { eager: true, query: '?url', import: 'default' },
 ) as Record<string, string>
 
 const globSports = import.meta.glob(
-  '../../Images/Sports/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp,WEBP}',
+  '../../Images/Sports/*.webp',
   { eager: true, query: '?url', import: 'default' },
 ) as Record<string, string>
 
 const globAnnualDay = import.meta.glob(
-  '../../Images/Annual Day/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp,WEBP}',
+  '../../Images/Annual Day/*.webp',
   { eager: true, query: '?url', import: 'default' },
 ) as Record<string, string>
 

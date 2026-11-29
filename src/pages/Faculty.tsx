@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { PageHero } from '../components/layout/PageHero'
+import { site } from '../config/site'
 import { facultyData } from '../data/faculty'
 import { Card } from '../components/ui/Card'
 import './Faculty.css'
@@ -56,7 +57,15 @@ export function Faculty() {
             {facultyData.map((f) => (
               <motion.div key={f.id} variants={facultyItem} custom={reduceMotion}>
                 <Card>
-                  <img src={f.photo} alt={f.name} className="faculty__photo" />
+                  <img
+                    src={f.photo}
+                    alt={f.name}
+                    className="faculty__photo"
+                    width={400}
+                    height={400}
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <h3>{f.name}</h3>
                   <p className="muted">{f.subject}</p>
                   <p className="faculty__meta">{f.qualification}</p>
@@ -68,9 +77,11 @@ export function Faculty() {
           <div className="faculty__join">
             <h3>{t('facultyPage.joinTitle')}</h3>
             <p>{t('facultyPage.joinText')}</p>
-            <a className="faculty__join-link" href={`mailto:${t('facultyPage.joinCta')}`}>
-              {t('facultyPage.joinCta')}
-            </a>
+            {site.emails[0] ? (
+              <a className="faculty__join-link" href={`mailto:${site.emails[0]}`}>
+                {site.emails[0]}
+              </a>
+            ) : null}
           </div>
         </div>
       </section>

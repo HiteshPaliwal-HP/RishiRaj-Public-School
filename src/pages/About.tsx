@@ -28,8 +28,7 @@ const valueKeys = [
 
 export function About() {
   const { t } = useTranslation()
-  const principalImg =
-    'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80'
+  const principalImg = '/images/Teachers/Omprakash.webp'
 
   return (
     <>
@@ -91,7 +90,13 @@ export function About() {
               <strong>{site.principalName}</strong> — {t('aboutPage.principalRole')}
             </footer>
           </blockquote>
-          <img src={principalImg} alt="" className="about-principal__photo" loading="lazy" />
+          <img
+            src={principalImg}
+            alt={site.principalName}
+            className="about-principal__photo"
+            loading="lazy"
+            decoding="async"
+          />
         </div>
       </section>
 

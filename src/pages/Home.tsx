@@ -168,7 +168,7 @@ export function Home() {
 
       <section className="em-home-cta rr-grain">
         <div className="rr-container em-home-cta__inner">
-          <p className="em-home-cta__text">{t('homeEmergent.finalCta', { year })}</p>
+          <p className="em-home-cta__text">{t('homeEmergent.finalCta')}</p>
           <Link className="em-home-btn em-home-btn--gold" to="/admissions">
             {t('homeEmergent.finalBtn')}
           </Link>

@@ -80,21 +80,23 @@ export function Gallery() {
             ))}
           </div>
 
-          <h2>{t('galleryPage.videoTitle')}</h2>
+          <h2 className="gallery__video-title">{t('galleryPage.videoTitle')}</h2>
           <div className="gallery__videos">
             <div className="gallery__video">
               <iframe
-                title="School video 1"
-                src="https://www.youtube-nocookie.com/embed/M7lc1UVf-VE"
+                title="स्वतंत्रता दिवस पर नन्हे- मुन्हे बच्चों की मनमोहक प्रस्तुति.."
+                src="https://www.youtube-nocookie.com/embed/ap5bOkqmuK0"
                 loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
             </div>
             <div className="gallery__video">
               <iframe
-                title="School video 2"
-                src="https://www.youtube-nocookie.com/embed/M7lc1UVf-VE"
+                title="Morning assembly and game periods in Rishiraj shikshan sansthan"
+                src="https://www.youtube-nocookie.com/embed/69sAUsC5jgI"
                 loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
             </div>

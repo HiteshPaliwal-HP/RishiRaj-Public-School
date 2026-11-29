@@ -157,7 +157,7 @@ export const hiTranslation = {
     visitCampusEyebrow: 'प्रवेश {{year}}',
     visitCampusTitleBefore: 'परिसर देखें। अपने बच्चे के ',
     visitCampusTitleAccent: 'भविष्य के शिक्षकों से मिलें।',
-    finalCta: '{{year}} प्रवेश खुले — सीमित सीटें।',
+    finalCta: 'प्रवेश खुले — सीमित सीटें।',
     finalBtn: 'अभी आवेदन करें',
     pillar1t: 'आरबीएसई जड़ें, व्यापक दृष्टि',
     pillar1d: 'प्रारंभिक वर्षों से सीनियर तक अंग्रेज़ी व हिंदी मार्गों के साथ बोर्ड-संरेखित शिक्षा।',

@@ -191,7 +191,7 @@ export const enTranslation = {
     filterAdmin: 'Admin Staff',
     joinTitle: 'Join Our Team',
     joinText: 'Are you a passionate educator? We would love to hear from you.',
-    joinCta: 'careers@rishirajschool.in',
+    joinCta: '',
   },
   galleryPage: {
     title: 'Gallery',
@@ -272,7 +272,7 @@ export const enTranslation = {
     visitCampusEyebrow: 'Admissions {{year}}',
     visitCampusTitleBefore: "Visit the campus. Meet your child's ",
     visitCampusTitleAccent: 'future teachers.',
-    finalCta: 'Admissions open for {{year}} — limited seats.',
+    finalCta: 'Admissions open — limited seats.',
     finalBtn: 'Apply now',
     pillar1t: 'RBSE roots, global outlook',
     pillar1d: 'Board-aligned academics with English and Hindi pathways from early years to senior secondary.',

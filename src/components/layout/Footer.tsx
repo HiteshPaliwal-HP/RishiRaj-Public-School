@@ -177,25 +177,36 @@ export function Footer() {
           </div>
           <div className="em-footer__dev-contact">
             <span className="em-footer__dev-label">Contact:</span>
-            <a className="em-footer__dev-link" href="tel:+919345785406">
-              <PhoneIcon />
-              <span>+91 93457 85406</span>
-            </a>
-            <span className="em-footer__dev-sep" aria-hidden>|</span>
-            <a className="em-footer__dev-link" href="mailto:your@email.com">
-              <MailIcon />
-              <span>hiteshpaliwal1703@gmail.com</span>
-            </a>
-            <a
-              className="em-footer__dev-wa"
-              href="https://wa.me/919345785406"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Chat on WhatsApp"
-              title="Chat on WhatsApp"
-            >
-              <WhatsAppIcon size={16} />
-            </a>
+            {site.devContact.phone ? (
+              <a
+                className="em-footer__dev-link"
+                href={`tel:${site.devContact.phone.replace(/\s/g, '')}`}
+              >
+                <PhoneIcon />
+                <span>{site.devContact.phone}</span>
+              </a>
+            ) : null}
+            {site.devContact.phone && site.devContact.email ? (
+              <span className="em-footer__dev-sep" aria-hidden>|</span>
+            ) : null}
+            {site.devContact.email ? (
+              <a className="em-footer__dev-link" href={`mailto:${site.devContact.email}`}>
+                <MailIcon />
+                <span>{site.devContact.email}</span>
+              </a>
+            ) : null}
+            {site.devContact.whatsappUrl ? (
+              <a
+                className="em-footer__dev-wa"
+                href={site.devContact.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat on WhatsApp"
+                title="Chat on WhatsApp"
+              >
+                <WhatsAppIcon size={16} />
+              </a>
+            ) : null}
           </div>
         </div>
       </div>
