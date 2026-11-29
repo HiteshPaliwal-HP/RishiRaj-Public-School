@@ -64,7 +64,7 @@ export function Admissions() {
       <PageHero
         variant="text"
         eyebrow={t('nav.admissions')}
-        title={t('admissionsPage.title', { year: '2026–27' })}
+        title={t('admissionsPage.title')}
         subtitle={t('admissionsPage.subtitle')}
         crumbs={[
           { label: t('breadcrumb.home'), to: '/' },
@@ -193,111 +193,6 @@ export function Admissions() {
                 <li>Caste certificate (if applicable)</li>
               </ul>
             </div>
-          </div>
-
-          <h2>{t('admissionsPage.feeTitle')}</h2>
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={`fee-${medium}`}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.25 }}
-            >
-              {medium === 'en' ? (
-                <>
-                  <p className="admissions__medium-label">{t('academicsPage.tabEnglish')} — Nursery to Class 10</p>
-                  <div className="admissions__table-wrap">
-                    <table className="admissions__table">
-                      <thead>
-                        <tr>
-                          <th>Class level</th>
-                          <th>Annual fee (approx.)</th>
-                          <th>Monthly tuition</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>Pre-Primary (Nursery–KG)</td>
-                          <td>₹8,000 – ₹10,000</td>
-                          <td>₹700 – ₹900</td>
-                        </tr>
-                        <tr>
-                          <td>Primary (Class 1–5)</td>
-                          <td>₹10,000 – ₹12,000</td>
-                          <td>₹900 – ₹1,100</td>
-                        </tr>
-                        <tr>
-                          <td>Middle (Class 6–8)</td>
-                          <td>₹12,000 – ₹15,000</td>
-                          <td>₹1,100 – ₹1,300</td>
-                        </tr>
-                        <tr>
-                          <td>Secondary (Class 9–10)</td>
-                          <td>₹15,000 – ₹18,000</td>
-                          <td>₹1,300 – ₹1,600</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </>
-              ) : (
-                <>
-                  <p className="admissions__medium-label">{t('academicsPage.tabHindi')} — Nursery to Class 12</p>
-                  <div className="admissions__table-wrap">
-                    <table className="admissions__table">
-                      <thead>
-                        <tr>
-                          <th>Class level</th>
-                          <th>Annual fee (approx.)</th>
-                          <th>Monthly tuition</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>Pre-Primary (Nursery–KG)</td>
-                          <td>₹7,000 – ₹9,000</td>
-                          <td>₹600 – ₹800</td>
-                        </tr>
-                        <tr>
-                          <td>Primary (Class 1–5)</td>
-                          <td>₹9,000 – ₹11,000</td>
-                          <td>₹800 – ₹1,000</td>
-                        </tr>
-                        <tr>
-                          <td>Middle (Class 6–8)</td>
-                          <td>₹11,000 – ₹14,000</td>
-                          <td>₹1,000 – ₹1,200</td>
-                        </tr>
-                        <tr>
-                          <td>Secondary (Class 9–10)</td>
-                          <td>₹14,000 – ₹17,000</td>
-                          <td>₹1,200 – ₹1,500</td>
-                        </tr>
-                        <tr>
-                          <td>Sr. Secondary (Class 11–12)</td>
-                          <td>₹17,000 – ₹21,000</td>
-                          <td>₹1,500 – ₹1,900</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </>
-              )}
-            </motion.div>
-          </AnimatePresence>
-          <p className="muted">{t('admissionsPage.feeNote1')}</p>
-          <p className="muted">{t('admissionsPage.feeNote2')}</p>
-
-          <div className="admissions__dates">
-            <h3>{t('admissionsPage.datesTitle')}</h3>
-            <ul>
-              <li>Forms available: January onwards</li>
-              <li>Last date to submit: March 31, 2026</li>
-              <li>Entrance assessment: First week of April 2026</li>
-              <li>Results & enrollment: April 15, 2026 onwards</li>
-              <li>Session begins: June 1, 2026</li>
-            </ul>
           </div>
 
           <div className="admissions__team">

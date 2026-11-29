@@ -212,7 +212,14 @@ export function Contact() {
 
       <section className="em-contact__map-section rr-container">
         <h2 className="em-contact__map-heading font-display">{t('contactPage.mapTitle')}</h2>
-        <iframe className="em-contact__map" title={t('contactPage.mapTitle')} src={site.mapEmbedUrl} loading="lazy" />
+        <iframe
+          className="em-contact__map"
+          title={t('contactPage.mapTitle')}
+          src={site.mapEmbedUrl}
+          allowFullScreen
+          loading="lazy"
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
       </section>
     </div>
   )

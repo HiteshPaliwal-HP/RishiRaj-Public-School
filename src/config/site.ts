@@ -35,12 +35,12 @@ export const site = {
     'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1920&q=80',
   mapEmbedUrl:
     (typeof import.meta.env.VITE_MAP_EMBED_URL === 'string' &&
-    import.meta.env.VITE_MAP_EMBED_URL.length > 0
+      import.meta.env.VITE_MAP_EMBED_URL.length > 0
       ? import.meta.env.VITE_MAP_EMBED_URL
-      : 'https://maps.google.com/maps?q=Nagaur,Rajasthan&output=embed'),
+      : 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d628.0670122286717!2d72.31907249354518!3d27.065423547527338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3940c3c8d52959a7%3A0x19079b28bf934807!2sRISHIRAJ%20SCHOOL%20MOKHERI!5e0!3m2!1sen!2sin!4v1795861027713!5m2!1sen!2sin'),
   socialUrls: {
-    facebook: 'https://facebook.com',
-    youtube: 'https://youtube.com',
+    facebook: 'https://www.facebook.com/rishirajschool',
+    youtube: 'https://www.youtube.com/@RishirajPublicSchoolMokheri',
     whatsapp: 'https://wa.me/919783653030',
     instagram: 'https://www.instagram.com/rishirajschool/',
   },

@@ -161,7 +161,7 @@ export const enTranslation = {
     noteHm: 'Affiliated to RBSE — Board Exams for Class 10 & 12',
   },
   admissionsPage: {
-    title: 'Admissions {{year}}',
+    title: 'Admissions',
     subtitle: "Begin Your Child's Journey to Excellence",
     banner: 'Admissions Currently Open — Limited Seats',
     processTitle: 'Admission Process',
