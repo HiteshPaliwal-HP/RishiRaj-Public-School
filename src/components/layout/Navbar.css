@@ -379,8 +379,38 @@
   color: var(--rr-gold);
 }
 
-.em-nav__drawer-cta {
+.em-nav__drawer-lang {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
   margin-top: 1rem;
+  padding: 0.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.em-nav__drawer-lang-btn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.em-nav__drawer-lang-btn.is-active {
+  background: #fff;
+  color: var(--rr-ink);
+}
+
+.em-nav__drawer-cta {
+  margin-top: 0.75rem;
   text-align: center;
   padding: 0.85rem;
   border-radius: 999px;

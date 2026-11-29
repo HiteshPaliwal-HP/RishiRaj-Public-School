@@ -129,6 +129,28 @@ export function Navbar() {
               {t(`nav.${item.key}`)}
             </NavLink>
           ))}
+          <div className="em-nav__drawer-lang" role="group" aria-label="Language">
+            <button
+              type="button"
+              className={`em-nav__drawer-lang-btn ${i18n.language.startsWith('en') ? 'is-active' : ''}`.trim()}
+              onClick={() => {
+                setLang('en')
+                setOpen(false)
+              }}
+            >
+              {t('nav.langEn')}
+            </button>
+            <button
+              type="button"
+              className={`em-nav__drawer-lang-btn ${i18n.language.startsWith('hi') ? 'is-active' : ''}`.trim()}
+              onClick={() => {
+                setLang('hi')
+                setOpen(false)
+              }}
+            >
+              {t('nav.langHi')}
+            </button>
+          </div>
           <Link to="/admissions" className="em-nav__drawer-cta" onClick={() => setOpen(false)}>
             {t('nav.admissionsOpen')}
           </Link>
