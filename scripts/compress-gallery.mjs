@@ -50,6 +50,7 @@ for (const cat of CATEGORIES) {
     const { size: before } = await stat(src)
 
     await sharp(src)
+      .rotate()
       .resize({ width: 1400, withoutEnlargement: true })
       .webp({ quality: 85 })
       .toFile(dest)

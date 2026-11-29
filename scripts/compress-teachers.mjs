@@ -35,6 +35,7 @@ for (const file of files) {
   const { size: before } = await (await import('fs')).promises.stat(src)
 
   await sharp(src)
+    .rotate()
     .resize(400, 400, {
       fit: 'cover',
       position: 'top',   // keep face in frame
