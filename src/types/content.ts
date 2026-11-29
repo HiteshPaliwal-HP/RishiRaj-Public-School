@@ -1,17 +1,8 @@
-export type FacultyDepartment =
-  | 'Primary'
-  | 'Middle School'
-  | 'Secondary'
-  | 'Senior Secondary'
-  | 'Admin Staff'
-
 export interface FacultyMember {
   id: number
   name: string
   subject: string
   qualification: string
-  experience: string
-  department: FacultyDepartment
   photo: string
   bio?: string
 }
