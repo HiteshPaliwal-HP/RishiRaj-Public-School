@@ -11,26 +11,38 @@ import './Admissions.css'
 
 const faqs = [
   {
+    qKey: 'faq1q',
+    aKey: 'faq1a',
     q: 'What is the medium of instruction?',
     a: 'We offer both English Medium (Class 1–10) and Hindi Medium (Nursery–12).',
   },
   {
+    qKey: 'faq2q',
+    aKey: 'faq2a',
     q: 'Is there a school bus facility?',
     a: 'Yes, school transport is available for nearby villages and areas.',
   },
   {
+    qKey: 'faq3q',
+    aKey: 'faq3a',
     q: 'What board is the school affiliated to?',
     a: 'Rajasthan Board of Secondary Education (RBSE).',
   },
   {
+    qKey: 'faq4q',
+    aKey: 'faq4a',
     q: 'Are there scholarships available?',
     a: 'Yes, merit-based scholarships and concessions for economically weaker sections.',
   },
   {
+    qKey: 'faq5q',
+    aKey: 'faq5a',
     q: 'Can we visit the school before applying?',
     a: 'Absolutely! School visits are welcome Mon–Sat, 9 AM–3 PM.',
   },
   {
+    qKey: 'faq6q',
+    aKey: 'faq6a',
     q: 'Is mid-session admission possible?',
     a: 'Subject to seat availability. Please contact the school office.',
   },
@@ -110,43 +122,43 @@ export function Admissions() {
               {medium === 'en' ? (
                 <>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Pre-Primary</h3>
-                    <p>Nursery, KG — Age: 3 to 5 years</p>
+                    <h3>{t('academicsPage.levelPrePrimary', { defaultValue: 'Pre-Primary' })}</h3>
+                    <p>{t('admissionsPage.agePrePrimary', { defaultValue: 'Nursery, KG — Age: 3 to 5 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Primary</h3>
-                    <p>Class 1–5 — Age: 6 to 10 years</p>
+                    <h3>{t('academicsPage.levelPrimary', { defaultValue: 'Primary' })}</h3>
+                    <p>{t('admissionsPage.agePrimary', { defaultValue: 'Class 1–5 — Age: 6 to 10 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Middle</h3>
-                    <p>Class 6–8 — Age: 11 to 13 years</p>
+                    <h3>{t('academicsPage.levelMiddle', { defaultValue: 'Middle' })}</h3>
+                    <p>{t('admissionsPage.ageMiddle', { defaultValue: 'Class 6–8 — Age: 11 to 13 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Secondary</h3>
-                    <p>Class 9–10 — Age: 14 to 15 years</p>
+                    <h3>{t('academicsPage.levelSecondary', { defaultValue: 'Secondary' })}</h3>
+                    <p>{t('admissionsPage.ageSecondary', { defaultValue: 'Class 9–10 — Age: 14 to 15 years' })}</p>
                   </div>
                 </>
               ) : (
                 <>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Pre-Primary</h3>
-                    <p>Nursery, KG — Age: 3 to 5 years</p>
+                    <h3>{t('academicsPage.levelPrePrimary', { defaultValue: 'Pre-Primary' })}</h3>
+                    <p>{t('admissionsPage.agePrePrimary', { defaultValue: 'Nursery, KG — Age: 3 to 5 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Primary</h3>
-                    <p>Class 1–5 — Age: 6 to 10 years</p>
+                    <h3>{t('academicsPage.levelPrimary', { defaultValue: 'Primary' })}</h3>
+                    <p>{t('admissionsPage.agePrimary', { defaultValue: 'Class 1–5 — Age: 6 to 10 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Middle</h3>
-                    <p>Class 6–8 — Age: 11 to 13 years</p>
+                    <h3>{t('academicsPage.levelMiddle', { defaultValue: 'Middle' })}</h3>
+                    <p>{t('admissionsPage.ageMiddle', { defaultValue: 'Class 6–8 — Age: 11 to 13 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Secondary</h3>
-                    <p>Class 9–10 — Age: 14 to 15 years</p>
+                    <h3>{t('academicsPage.levelSecondary', { defaultValue: 'Secondary' })}</h3>
+                    <p>{t('admissionsPage.ageSecondary', { defaultValue: 'Class 9–10 — Age: 14 to 15 years' })}</p>
                   </div>
                   <div className="admissions__card em-card em-card--interactive">
-                    <h3>Sr. Secondary</h3>
-                    <p>Class 11–12 — Age: 16 to 17 years</p>
+                    <h3>{t('academicsPage.levelSrSecondary', { defaultValue: 'Sr. Secondary' })}</h3>
+                    <p>{t('admissionsPage.ageSrSecondary', { defaultValue: 'Class 11–12 — Age: 16 to 17 years' })}</p>
                   </div>
                 </>
               )}
@@ -156,17 +168,17 @@ export function Admissions() {
           <h2>{t('admissionsPage.processTitle')}</h2>
           <ol className="admissions__steps">
             {[
-              'Visit school / contact us',
-              'Collect application form',
-              'Fill & submit with documents',
-              'Entrance assessment',
-              'Fee payment & enrollment',
+              { key: 'step1', fallback: 'Visit school / contact us' },
+              { key: 'step2', fallback: 'Collect application form' },
+              { key: 'step3', fallback: 'Fill & submit with documents' },
+              { key: 'step4', fallback: 'Entrance assessment' },
+              { key: 'step5', fallback: 'Fee payment & enrollment' },
             ].map((s, i) => (
-              <li key={s} className="admissions__step em-card em-card--interactive">
+              <li key={s.key} className="admissions__step em-card em-card--interactive">
                 <span className="admissions__step-num">{i + 1}</span>
                 <div>
-                  <strong>Step {i + 1}</strong>
-                  <p className="muted">{s}</p>
+                  <strong>{t('admissionsPage.stepLabel', { n: i + 1, defaultValue: `Step ${i + 1}` })}</strong>
+                  <p className="muted">{t(`admissionsPage.${s.key}`, { defaultValue: s.fallback })}</p>
                 </div>
               </li>
             ))}
@@ -175,22 +187,22 @@ export function Admissions() {
           <h2>{t('admissionsPage.documentsTitle')}</h2>
           <div className="admissions__docs">
             <div>
-              <h4>General</h4>
+              <h4>{t('admissionsPage.docGeneralTitle', { defaultValue: 'General' })}</h4>
               <ul>
-                <li>Birth certificate</li>
-                <li>Aadhaar (child + parents)</li>
-                <li>Passport photos (4)</li>
-                <li>Transfer certificate (if applicable)</li>
-                <li>Previous report card</li>
+                <li>{t('admissionsPage.docGeneral1', { defaultValue: 'Birth certificate' })}</li>
+                <li>{t('admissionsPage.docGeneral2', { defaultValue: 'Aadhaar (child + parents)' })}</li>
+                <li>{t('admissionsPage.docGeneral3', { defaultValue: 'Passport photos (4)' })}</li>
+                <li>{t('admissionsPage.docGeneral4', { defaultValue: 'Transfer certificate (if applicable)' })}</li>
+                <li>{t('admissionsPage.docGeneral5', { defaultValue: 'Previous report card' })}</li>
               </ul>
             </div>
             <div>
-              <h4>Class 9–12</h4>
+              <h4>{t('admissionsPage.docSeniorTitle', { defaultValue: 'Class 9–12' })}</h4>
               <ul>
-                <li>Class 8/10 mark sheet (original + copy)</li>
-                <li>Transfer certificate</li>
-                <li>Character certificate</li>
-                <li>Caste certificate (if applicable)</li>
+                <li>{t('admissionsPage.docSenior1', { defaultValue: 'Class 8/10 mark sheet (original + copy)' })}</li>
+                <li>{t('admissionsPage.docSenior2', { defaultValue: 'Transfer certificate' })}</li>
+                <li>{t('admissionsPage.docSenior3', { defaultValue: 'Character certificate' })}</li>
+                <li>{t('admissionsPage.docSenior4', { defaultValue: 'Caste certificate (if applicable)' })}</li>
               </ul>
             </div>
           </div>
@@ -200,27 +212,33 @@ export function Admissions() {
             <p>
               📞 {site.phones[0]} · {site.emails[0]}
             </p>
-            <p className="muted">Office: Mon–Sat, 9:00 AM – 4:00 PM</p>
+            <p className="muted">
+              {t('admissionsPage.officeHours', { defaultValue: 'Office: Mon–Sat, 9:00 AM – 4:00 PM' })}
+            </p>
           </div>
 
           <h2>{t('admissionsPage.faqTitle')}</h2>
           <div className="admissions__faq">
             {faqs.map((item, i) => (
-              <div key={item.q} className="admissions__faq-item">
+              <div key={item.qKey} className="admissions__faq-item">
                 <button
                   type="button"
                   className="admissions__faq-q"
                   aria-expanded={openFaq === i}
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
                 >
-                  {item.q}
+                  {t(`admissionsPage.${item.qKey}`, { defaultValue: item.q })}
                 </button>
-                {openFaq === i ? <p className="admissions__faq-a">{item.a}</p> : null}
+                {openFaq === i ? (
+                  <p className="admissions__faq-a">
+                    {t(`admissionsPage.${item.aKey}`, { defaultValue: item.a })}
+                  </p>
+                ) : null}
               </div>
             ))}
           </div>
 
-          <h2>Quick enquiry</h2>
+          <h2>{t('admissionsPage.quickEnquiry', { defaultValue: 'Quick enquiry' })}</h2>
           <AnimatePresence mode="wait">
             {status === 'ok' ? (
               <FormSubmitFeedback key="ok" variant="success" className="admissions__form-feedback">

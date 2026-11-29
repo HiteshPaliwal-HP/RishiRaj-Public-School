@@ -169,14 +169,24 @@ export function Footer() {
         <div className="em-footer__dev" aria-label="Developer credit and services">
           <div className="em-footer__dev-info">
             <p className="em-footer__dev-credit">
-              Designed &amp; Developed by <span className="em-footer__dev-name">Hitesh Paliwal</span>
+              {t('footer.devDesignedBy', { defaultValue: 'Designed & Developed by' })}{' '}
+              <span className="em-footer__dev-name">
+                {t('footer.devName', { defaultValue: 'Hitesh Paliwal' })}
+              </span>
             </p>
             <p className="em-footer__dev-promo">
-              <strong>Looking to grow your business online?</strong> We offer Website Development, SEO &amp; Digital Marketing Services.
+              <strong>
+                {t('footer.devPromoLead', { defaultValue: 'Looking to grow your business online?' })}
+              </strong>{' '}
+              {t('footer.devPromoBody', {
+                defaultValue: 'We offer Website Development, SEO & Digital Marketing Services.',
+              })}
             </p>
           </div>
           <div className="em-footer__dev-contact">
-            <span className="em-footer__dev-label">Contact:</span>
+            <span className="em-footer__dev-label">
+              {t('footer.devContactLabel', { defaultValue: 'Contact:' })}
+            </span>
             {site.devContact.phone ? (
               <a
                 className="em-footer__dev-link"

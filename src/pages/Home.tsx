@@ -132,13 +132,19 @@ export function Home() {
             {testimonialHome.map((q) => (
               <blockquote key={q.id} className="em-home-t-card">
                 <QuoteIcon />
-                <p className="em-home-t-card__quote">{q.quote}</p>
+                <p className="em-home-t-card__quote">
+                  {t(`testimonials.${q.id}.quote`, { defaultValue: q.quote })}
+                </p>
                 <footer className="em-home-t-card__foot">
-                  <span className="em-home-t-card__name">{q.parentName}</span>
+                  <span className="em-home-t-card__name">
+                    {t(`testimonials.${q.id}.parentName`, { defaultValue: q.parentName })}
+                  </span>
                   <span className="em-home-t-card__sep" aria-hidden>
                     ·
                   </span>
-                  <span className="em-home-t-card__role">{q.studentClass}</span>
+                  <span className="em-home-t-card__role">
+                    {t(`testimonials.${q.id}.studentClass`, { defaultValue: q.studentClass })}
+                  </span>
                 </footer>
               </blockquote>
             ))}

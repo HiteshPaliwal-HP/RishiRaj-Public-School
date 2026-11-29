@@ -91,31 +91,50 @@ export function Academics() {
                     <table className="academics__table">
                       <thead>
                         <tr>
-                          <th>Level</th>
-                          <th>Classes</th>
-                          <th>Subjects offered</th>
+                          <th>{t('academicsPage.thLevel', { defaultValue: 'Level' })}</th>
+                          <th>{t('academicsPage.thClasses', { defaultValue: 'Classes' })}</th>
+                          <th>{t('academicsPage.thSubjectsOffered', { defaultValue: 'Subjects offered' })}</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
-                          <td>Pre-Primary</td>
-                          <td>Nursery, KG</td>
-                          <td>English Alphabets, Numbers, Drawing, Rhymes, Moral Stories, Activity-Based Learning</td>
+                          <td>{t('academicsPage.levelPrePrimary', { defaultValue: 'Pre-Primary' })}</td>
+                          <td>{t('academicsPage.clsNurseryKg', { defaultValue: 'Nursery, KG' })}</td>
+                          <td>
+                            {t('academicsPage.emSubPrePrimary', {
+                              defaultValue:
+                                'English Alphabets, Numbers, Drawing, Rhymes, Moral Stories, Activity-Based Learning',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Primary</td>
-                          <td>Class 1–5</td>
-                          <td>English, Hindi, Maths, EVS, General Knowledge, Arts & Crafts, Computer Basics</td>
+                          <td>{t('academicsPage.levelPrimary', { defaultValue: 'Primary' })}</td>
+                          <td>{t('academicsPage.cls1_5', { defaultValue: 'Class 1–5' })}</td>
+                          <td>
+                            {t('academicsPage.emSubPrimary', {
+                              defaultValue:
+                                'English, Hindi, Maths, EVS, General Knowledge, Arts & Crafts, Computer Basics',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Middle</td>
-                          <td>Class 6–8</td>
-                          <td>English, Hindi, Maths, Science, Social Studies, Computer, Sanskrit</td>
+                          <td>{t('academicsPage.levelMiddle', { defaultValue: 'Middle' })}</td>
+                          <td>{t('academicsPage.cls6_8', { defaultValue: 'Class 6–8' })}</td>
+                          <td>
+                            {t('academicsPage.emSubMiddle', {
+                              defaultValue: 'English, Hindi, Maths, Science, Social Studies, Computer, Sanskrit',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Secondary</td>
-                          <td>Class 9–10</td>
-                          <td>English, Hindi, Maths, Science, Social Science, IT, Physical Education</td>
+                          <td>{t('academicsPage.levelSecondary', { defaultValue: 'Secondary' })}</td>
+                          <td>{t('academicsPage.cls9_10', { defaultValue: 'Class 9–10' })}</td>
+                          <td>
+                            {t('academicsPage.emSubSecondary', {
+                              defaultValue:
+                                'English, Hindi, Maths, Science, Social Science, IT, Physical Education',
+                            })}
+                          </td>
                         </tr>
                       </tbody>
                     </table>
@@ -130,36 +149,56 @@ export function Academics() {
                     <table className="academics__table">
                       <thead>
                         <tr>
-                          <th>Level</th>
-                          <th>Classes</th>
-                          <th>Subjects</th>
+                          <th>{t('academicsPage.thLevel', { defaultValue: 'Level' })}</th>
+                          <th>{t('academicsPage.thClasses', { defaultValue: 'Classes' })}</th>
+                          <th>{t('academicsPage.thSubjects', { defaultValue: 'Subjects' })}</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
-                          <td>Pre-Primary</td>
-                          <td>Nursery, KG</td>
-                          <td>Hindi alphabets, numbers, drawing, activities</td>
+                          <td>{t('academicsPage.levelPrePrimary', { defaultValue: 'Pre-Primary' })}</td>
+                          <td>{t('academicsPage.clsNurseryKg', { defaultValue: 'Nursery, KG' })}</td>
+                          <td>
+                            {t('academicsPage.hmSubPrePrimary', {
+                              defaultValue: 'Hindi alphabets, numbers, drawing, activities',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Primary</td>
-                          <td>Class 1–5</td>
-                          <td>Hindi, English, Maths, EVS, GK, Art</td>
+                          <td>{t('academicsPage.levelPrimary', { defaultValue: 'Primary' })}</td>
+                          <td>{t('academicsPage.cls1_5', { defaultValue: 'Class 1–5' })}</td>
+                          <td>
+                            {t('academicsPage.hmSubPrimary', {
+                              defaultValue: 'Hindi, English, Maths, EVS, GK, Art',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Middle</td>
-                          <td>Class 6–8</td>
-                          <td>Hindi, English, Maths, Science, Social Studies</td>
+                          <td>{t('academicsPage.levelMiddle', { defaultValue: 'Middle' })}</td>
+                          <td>{t('academicsPage.cls6_8', { defaultValue: 'Class 6–8' })}</td>
+                          <td>
+                            {t('academicsPage.hmSubMiddle', {
+                              defaultValue: 'Hindi, English, Maths, Science, Social Studies',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Secondary</td>
-                          <td>Class 9–10</td>
-                          <td>Full RBSE curriculum</td>
+                          <td>{t('academicsPage.levelSecondary', { defaultValue: 'Secondary' })}</td>
+                          <td>{t('academicsPage.cls9_10', { defaultValue: 'Class 9–10' })}</td>
+                          <td>
+                            {t('academicsPage.hmSubSecondary', {
+                              defaultValue: 'Full RBSE curriculum',
+                            })}
+                          </td>
                         </tr>
                         <tr>
-                          <td>Senior Secondary</td>
-                          <td>Class 11–12</td>
-                          <td>Science / Arts / Commerce streams</td>
+                          <td>{t('academicsPage.levelSrSecondary', { defaultValue: 'Senior Secondary' })}</td>
+                          <td>{t('academicsPage.cls11_12', { defaultValue: 'Class 11–12' })}</td>
+                          <td>
+                            {t('academicsPage.hmSubSrSecondary', {
+                              defaultValue: 'Science / Arts / Commerce streams',
+                            })}
+                          </td>
                         </tr>
                       </tbody>
                     </table>
@@ -173,22 +212,29 @@ export function Academics() {
           <SectionTitle title={t('academicsPage.methodologyTitle')} />
           <div className="academics__cards">
             {[
-              'Activity-based learning (Pre-Primary)',
-              'Conceptual & analytical (Middle School)',
-              'Board-exam focused (Secondary)',
-              'Career guidance (Senior Secondary)',
-            ].map((text) => (
-              <Card key={text}>
-                <p>{text}</p>
+              { key: 'method1', fallback: 'Activity-based learning (Pre-Primary)' },
+              { key: 'method2', fallback: 'Conceptual & analytical (Middle School)' },
+              { key: 'method3', fallback: 'Board-exam focused (Secondary)' },
+              { key: 'method4', fallback: 'Career guidance (Senior Secondary)' },
+            ].map((item) => (
+              <Card key={item.key}>
+                <p>{t(`academicsPage.${item.key}`, { defaultValue: item.fallback })}</p>
               </Card>
             ))}
           </div>
 
           <SectionTitle title={t('academicsPage.subjectsTitle')} />
           <div className="academics__pills">
-            {['NCC', 'Yoga', 'Sports', 'Drawing', 'Music', 'Computer Lab'].map((p) => (
-              <span key={p} className="academics__pill">
-                {p}
+            {[
+              { key: 'pillNcc', fallback: 'NCC' },
+              { key: 'pillYoga', fallback: 'Yoga' },
+              { key: 'pillSports', fallback: 'Sports' },
+              { key: 'pillDrawing', fallback: 'Drawing' },
+              { key: 'pillMusic', fallback: 'Music' },
+              { key: 'pillComputerLab', fallback: 'Computer Lab' },
+            ].map((p) => (
+              <span key={p.key} className="academics__pill">
+                {t(`academicsPage.${p.key}`, { defaultValue: p.fallback })}
               </span>
             ))}
           </div>

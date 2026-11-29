@@ -128,7 +128,7 @@ export function About() {
                 <span className="about-timeline__dot" />
                 <div className="about-timeline__card">
                   <span className="about-timeline__year">{m.year}</span>
-                  <p>{m.text}</p>
+                  <p>{t(`aboutPage.m${m.year}`, { defaultValue: m.text })}</p>
                 </div>
               </li>
             ))}

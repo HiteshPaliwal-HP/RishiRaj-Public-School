@@ -22,10 +22,13 @@ export function TestimonialsSection() {
       <div className="rr-container">
         <SectionTitle title={t('home.testimonials.title')} align="center" light />
         <blockquote className="testimonials__quote">
-          <p>“{current.quote}”</p>
+          <p>“{t(`testimonials.${current.id}.quote`, { defaultValue: current.quote })}”</p>
           <footer>
-            <strong>{current.parentName}</strong>
-            <span className="muted-light"> · {current.studentClass}</span>
+            <strong>{t(`testimonials.${current.id}.parentName`, { defaultValue: current.parentName })}</strong>
+            <span className="muted-light">
+              {' '}
+              · {t(`testimonials.${current.id}.studentClass`, { defaultValue: current.studentClass })}
+            </span>
             <div className="testimonials__stars" aria-label={`${current.rating} stars`}>
               {Array.from({ length: current.rating }).map((_, i) => (
                 <span key={i}>★</span>
